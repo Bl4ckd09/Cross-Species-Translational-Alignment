@@ -7,7 +7,7 @@ anndata==0.12.19
 annotated-doc==0.0.4
 anyio==4.14.1
 array-api-compat==1.15.0
-certifi==2026.6.17
+certifi==2026.10.18
 charset-normalizer==3.4.7
 click==8.4.2
 contourpy==1.3.3
