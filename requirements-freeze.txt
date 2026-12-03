@@ -75,5 +75,5 @@ transformers==5.13.0
 typer==0.26.8
 typing_extensions==4.16.0
 tzdata==2026.2
-urllib3==2.7.0
+urllib3==2.8.0
 zarr==3.1.6
