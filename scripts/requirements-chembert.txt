@@ -11,7 +11,7 @@
 #
 # The ChemBERTa embeddings cache to data/features/, so featurization runs once.
 
-torch>=2.1          # Intel-mac only: there torch<=2.2.2, so also pin transformers==4.44.2
+torch>=2.13.0          # Intel-mac only: there torch<=2.2.2, so also pin transformers==4.44.2
 transformers>=4.30
 rdkit
 pandas
