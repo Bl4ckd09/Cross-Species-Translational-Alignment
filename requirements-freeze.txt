@@ -69,7 +69,7 @@ statsmodels==0.14.6
 sympy==1.14.0
 threadpoolctl==3.6.0
 tokenizers==0.22.2
-torch==2.2.2
+torch==2.13.0
 tqdm==4.68.3
 transformers==5.13.0
 typer==0.26.8
