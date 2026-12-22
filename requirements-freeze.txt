@@ -71,7 +71,7 @@ threadpoolctl==3.6.0
 tokenizers==0.22.2
 torch==2.2.2
 tqdm==4.68.3
-transformers==5.13.0
+transformers==5.25.0
 typer==0.26.8
 typing_extensions==4.16.0
 tzdata==2026.2
