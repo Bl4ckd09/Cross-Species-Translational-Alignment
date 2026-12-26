@@ -11,9 +11,8 @@ Two interchangeable backends behind ONE contract:  featurize(connectivities, kin
 
 --------------------------------------------------------------------------------------------
 TEAMMATES — to use ChemBERT instead of ECFP:
-  1) install (on a torch-capable machine — Apple-Silicon/Linux/cloud):
-        pip install "torch>=2.1" "transformers>=4.30" "rdkit"
-     (Intel-mac note: torch caps at 2.2.2, so there pin  "transformers==4.44.2"  to match.)
+  1) On Apple Silicon or Linux, run: pip install -r scripts/requirements-chembert.txt
+     On Intel Macs, use the default Torch-free ECFP4 backend.
   2) flip ONE line in scripts/run_experiment.py:   CFG["struct_kind"] = "chembert"
      (or run:  python -c "from structure_embed import featurize; featurize(conns, kind='chembert')")
   Both backends cache to data/features/, so you featurize once and reuse.

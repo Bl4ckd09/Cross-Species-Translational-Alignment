@@ -8,6 +8,4 @@ scipy==1.17.1
 pyarrow==24.0.0
 rdkit            # tested with 2025.09.3
 
-# Optional — only for the planned ChemBERT structure encoder (Intel-mac: pin torch==2.2.2, or use onnxruntime):
-# torch==2.2.2
-# transformers
+# For the optional ChemBERT encoder on Linux or Apple Silicon, see scripts/requirements-chembert.txt.
