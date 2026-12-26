@@ -1,6 +1,5 @@
-# ChemBERT structure encoder — install on a TORCH-CAPABLE machine
-# (Apple-Silicon / Linux / cloud GPU). The Intel-Mac dev box can't run this
-# (torch caps at 2.2.2 there), which is why ECFP4 is the default backend.
+# ChemBERT encoder for Apple Silicon or Linux.
+# On Intel Macs, use the default Torch-free ECFP4 encoder.
 #
 # Standard install (torch-capable box):
 #   pip install -r scripts/requirements-chembert.txt
@@ -11,7 +10,7 @@
 #
 # The ChemBERTa embeddings cache to data/features/, so featurization runs once.
 
-torch>=2.1          # Intel-mac only: there torch<=2.2.2, so also pin transformers==4.44.2
+torch>=2.9.1
 transformers>=5.25.0
 rdkit
 pandas
