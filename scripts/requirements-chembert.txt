@@ -10,7 +10,7 @@
 #
 # The ChemBERTa embeddings cache to data/features/, so featurization runs once.
 
-torch>=2.9.1
+torch>=2.13.0
 transformers>=5.25.0
 rdkit
 pandas
