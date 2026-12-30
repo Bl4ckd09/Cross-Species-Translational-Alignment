@@ -5,7 +5,7 @@ pandas==3.0.3
 numpy==2.4.6
 scikit-learn==1.9.0
 scipy==1.17.1
-pyarrow==24.0.0
+pyarrow==26.0.1
 rdkit            # tested with 2025.09.3
 
 # For the optional ChemBERT encoder on Linux or Apple Silicon, see scripts/requirements-chembert.txt.
